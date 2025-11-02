@@ -1,0 +1,108 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	color: #333;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+header{
+	background: rgba(255, 255, 255,0.1);
+	background-filter: blur(10px);
+	color: #FFFFFF;
+	text-align: center;
+	padding: 2rem 1rem;
+	border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+header h1{
+	font-size: 2.2rem;
+	margin-bottom: 0.5rem;
+}
+header p{
+	opacity: 0.9;
+	font-size: 1.1rem;
+}
+main{
+	flex: 1;
+	display: flex;
+	justify-content: center;
+	padding: 2rem 1rem;
+}
+.calculator{
+	background: #FFFFFF;
+	padding: 2rem;
+	border-radius: 16px;
+	box-shadow: 0 10px 30px rgba(0,0,0.2);
+	width: 100%;
+	max-width: 500px;
+}
+.calculator h2{
+	margin-bottom: 1.5rem;
+	color: #2c3c50;
+	text-align: center;
+	font-size: 1.6rem;
+}
+.input-group{
+	margin-bottom: 1rem;
+}
+.input-group label{
+	display: block;
+	margin-bottom: 0.5rem;
+	font-weight: 600;
+	color: #2c3e50;
+}
+.input-group input{
+	width: 100%;
+	padding: 0.8rem;
+	font-size: 1rem;
+	border: 2px solid #ddd;
+	border-radius: 8px;
+	transition: border 0.3s;
+}
+.input-group input:focus{
+	outline: none;
+	border-color: #667eea;
+}
+#calculate{
+	width: 100%;
+	padding: 1rem;
+	font-size: 1.1rem;
+	font-weight: bold;
+	color: #FFFFFF;
+	background: #667eea;
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+	margin-top: 1rem;
+	transition: background 0.3s;
+}
+#calculate:hover{
+	background: #5a6fd8;
+}
+#growth-result{
+	margin-top: 1.5rem;
+	text-align: center;
+	font-size: 1.3rem;
+	font-weight: bold;
+	padding: 1rem;
+	border-radius: 8px;
+	min-height: 60px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+footer{
+	text-align: center;
+	padding: 1.5rem;
+	color: rgba(255,255,255,0.8);
+	font-size: 0.9rem;
+}
+@media(max-width: 600px){
+	header h1{font-size: 1.8rem;}
+	.calculator{padding: 1.5rem;}
+}

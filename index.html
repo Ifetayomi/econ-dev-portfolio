@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>GDP Growth Calculator</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<header>
+		<h1>Global Economic Indicators</h1>
+		<p>Track GDP growth in real time</p>
+	</header>
+	
+	<main>
+		<section class="calculator">
+			<h2>GDP Growth Calculator</h2>
+			
+			<div class="input-group">
+				<label for="current-gdp">Current Year GDP (billions USD):</label>
+				<input type="number" id="current-gdp" placeholder="e.g. 110"/>
+			</div>
+			
+			<div class="input-group">
+				<label for="previous-gdp">Previous Year GDP (billions USD):</label>
+				<input type="number" id="previous-gdp" placeholder="e.g. 100">
+			</div>
+			
+			<button id="calculate">Calculate Growth %</button>
+			<p id="growth-result">Enter values and click calculate</p>
+		</section>
+	</main>
+	
+	<footer>
+		<p>Built by <strong>Ruthless Tech</strong>-Economist Web Developer</p>
+	</footer>
+	<script src="script.js"></script>
+</body>
+</html>
